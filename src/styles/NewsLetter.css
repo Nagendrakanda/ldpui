@@ -1,0 +1,87 @@
+.newsletter-section {
+  margin-bottom: 3.75rem;
+  margin-top: 30px;
+}
+
+.pdf-cards {
+  padding: 1.25rem;
+}
+/* Dropdown wrapper */
+.dropdown-wrapper {
+  width: 100%;
+  min-width: 200px;
+  max-width: 16%;
+  position: relative;
+  height: 48px;
+  margin-bottom: 24px;
+}
+
+/* Trigger button */
+.dropdown-triggers {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  cursor: pointer;
+  background: white;
+  border: 1px solid #0f104266;
+  padding: 0.675rem 1rem;
+  height: 48px;
+}
+
+/* Keyboard focus */
+.dropdown-triggers:focus-visible {
+  outline: 2px solid #4c4c67;
+  outline-offset: 2px;
+}
+
+/* Chevron animation */
+.chevron {
+  transition: transform 0.3s ease;
+  font-size: 0.8rem;
+  width: 20px;
+  height: 20px;
+}
+
+.chevron-rotated {
+  transform: rotate(180deg);
+}
+
+/* Dropdown menu container */
+.dropdown-menu-custom {
+  position: absolute;
+  width: 100%;
+  max-height: 180px;
+  overflow-y: auto;
+  z-index: 1000;
+  scrollbar-width: thin;
+}
+.newsletter-title {
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+}
+.year-title{
+  font-size: 1rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+}
+/*mobile*/
+@media (max-width: 480px) {
+  .dropdown-wrapper {
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+  .newsletter-title {
+    font-size: 1.125rem;
+  }
+}
+
+.filter-title-style {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.125rem;
+}
+
+.news-label {
+  font-size: 1rem;
+}

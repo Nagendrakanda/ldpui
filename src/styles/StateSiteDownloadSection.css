@@ -1,0 +1,117 @@
+.download-buttons {
+	margin-bottom: 60px;
+}
+
+.badge-image-wrapper {
+	width: 171px;
+	height: 57px;
+	position: relative;
+}
+
+.download-media-group {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 16px;
+}
+
+.download-qr-wrapper {
+	flex-shrink: 0;
+	width: 200px;
+	height: 200px;
+	position: relative;
+}
+
+.download-store-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	justify-content: center;
+}
+
+.download-store-link {
+	display: inline-block;
+	line-height: 0;
+}
+
+.download-store-buttons .row > * {
+	margin-top: 4px !important;
+}
+
+.state-site-download-section .row.g-4 > .col-12 {
+	margin-top: 0 !important;
+}
+
+.state-site-download-section .row.g-4 > .col-12.d-flex + .col-12.d-flex {
+	margin-top: 1.25rem !important;
+}
+
+.contact-section .contact-address h6 b {
+	font-size: 1.125rem;
+	line-height: 1.5rem;
+	font-weight: 600;
+	margin-bottom: 0.625rem;
+	color: var(--color-foundation-blue) !important;
+}
+.contact-section .contact-address h5 b {
+	font-size: 1.5rem;
+	line-height: 2.125rem;
+	font-weight: 600;
+	margin-bottom: 0.625rem;
+	color: var(--color-foundation-blue) !important;
+}
+.call-title{
+	font-size: 2.375rem;
+	line-height: 3rem;
+	font-weight: 600;
+}
+@media (max-width: 767.99px) {
+	.download-buttons {
+		margin-bottom: 48px;
+	}
+
+	.download-qr-wrapper,
+	.qr-code {
+		display: none;
+	}
+
+	.download-media-group {
+		justify-content: center;
+	}
+
+	.download-store-buttons {
+		justify-content: center;
+		gap: 1.5rem;
+	}
+}
+
+@media (min-width: 768px) and (max-width: 1023.99px) {
+	.download-qr-wrapper,
+	.qr-code {
+		display: none;
+	}
+
+	.download-media-group {
+		justify-content: flex-start;
+	}
+
+	.download-store-buttons {
+		justify-content: flex-start;
+		gap: 1.5rem;
+	}
+}
+
+@media (min-width: 1023.98px) {
+	.download-media-group {
+		justify-content: flex-start;
+		align-items: center;
+		gap: 20px;
+	}
+
+	.download-store-buttons {
+		flex-direction: column;
+		align-items: flex-start;
+		justify-content: flex-start;
+		gap: 1.5rem;
+	}
+}

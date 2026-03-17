@@ -1,0 +1,145 @@
+.faq-section {
+	border-radius: 0.625rem;
+}
+.faq-box {
+	all: unset;
+	display: block;
+	width: 100%;
+	box-sizing: border-box;
+	background-color: #ffffff;
+	padding: 0;
+	border: 2px solid #72acc233;
+	border-radius: 0.625rem;
+	margin-bottom: 1rem;
+}
+
+.question-title {
+	font-size: 1.125rem;
+	line-height: 1.5rem;
+	color: #4763ac;
+}
+.first-card-title {
+	font-size: 1.125rem;
+	line-height: 1.5rem;
+	color: #4763ac;
+}
+.card-text-container {
+	min-width: 0;
+	flex: 1;
+}
+
+.rich-text-wrapper {
+	width: 100%;
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}
+
+.rich-text-wrapper * {
+	max-width: 100%;
+}
+
+.embedded-inline {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+	max-width: 100%;
+}
+
+.embedded-text {
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}
+
+.faq-inline-asset-wrap,
+.faq-inline-asset-link {
+	display: inline-flex;
+	margin: 0.5rem 0.75rem 0.5rem 0;
+	vertical-align: middle;
+}
+
+.faq-inline-asset {
+	max-width: 100%;
+	height: auto;
+}
+
+.faq-box:has(> button:focus),
+.faq-box:has(> button:focus-visible) {
+	outline: 2px solid var(--color-foundation-blue);
+	outline-offset: 2px;
+	border-radius: 4px;
+}
+.faq-box.bg-faq-open:has(> button:focus),
+.faq-box.bg-faq-open:has(> button:focus-visible) {
+	outline: none;
+	box-shadow: none;
+}
+.faq {
+	padding-bottom: 6.25rem;
+}
+
+.plus {
+	margin-top: -4px;
+}
+
+.faq-answer p {
+	margin-bottom: 1rem;
+}
+.faq-answer p button {
+	margin-top: -4px;
+	font-size: 18px;
+}
+.faq-expand-style {
+	margin-bottom: 1.25rem;
+	font-size: 1.125rem;
+	line-height: 1.5rem;
+}
+
+.address-content a {
+	color: #3352a3;
+	text-decoration: underline;
+}
+
+.address-content a:hover,
+.address-content a:focus {
+	text-decoration: none;
+}
+
+/* Contact row layout */
+.contact-row {
+	display: flex;
+	align-items: flex-start;
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+/* Inline icon + label */
+.contact-inline {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	min-width: 140px;
+	font-weight: 600;
+	color: #3352a3;
+}
+
+/* Links */
+.contact-link {
+	color: #3352a3;
+	text-decoration: underline;
+	font-weight: 500;
+}
+
+/* Hover behavior */
+.contact-link:hover,
+.contact-link:focus {
+	text-decoration: none;
+}
+.card-text-container p {
+	margin-bottom: 2px; /* adjust to 4px or 8px if needed */
+}
+@media (max-width: 768px) {
+	.faq-box {
+		margin-bottom: 1rem;
+	}
+}

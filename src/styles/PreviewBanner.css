@@ -1,0 +1,18 @@
+.preview-banner {
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.preview-banner__link {
+  margin-left: 12px;
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.preview-banner__link:hover {
+  text-decoration: underline;
+}

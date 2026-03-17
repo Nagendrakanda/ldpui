@@ -1,0 +1,102 @@
+/* Mobile search bar slide animation */
+.search-slide {
+  max-height: 0;
+  overflow: hidden;
+  background: #fff;
+  transition: max-height 0.4s ease-in-out, padding 0.3s ease-in-out;
+  position: relative;
+  top: 80px; /* adjust if navbar height differs */
+  z-index: 999;
+}
+
+.search-slide--open {
+  max-height: 100px;
+}
+
+.active-link {
+  font-weight: 600;
+}
+.no-wrap {
+  white-space: nowrap;
+}
+.custom-search-style {
+  min-width: 120px;
+}
+.chevron-icon {
+  transition: transform 0.3s ease;
+}
+
+.chevron-icon.rotate {
+  transform: rotate(180deg);
+}
+.img-filter-invert {
+  filter: brightness(1) invert(1);
+}
+
+.mobile-offcanvas {
+  transition: transform 0.3s ease-in-out, visibility 0.3s;
+}
+
+.mobile-offcanvas.show {
+  visibility: visible;
+}
+
+.mobile-offcanvas:not(.show) {
+  visibility: hidden;
+}
+
+.accordion-content {
+  overflow: hidden;
+  max-height: 0;
+  padding-top: 0;
+  transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
+}
+
+.accordion-content.open {
+  max-height: 500px;
+  padding-top: 12px;
+}
+
+.mobile-lang-dropdown {
+  overflow: hidden;
+  max-height: 0;
+  padding-top: 0;
+  transition: max-height 0.4s ease-in-out, padding 0.4s ease-in-out;
+}
+
+.mobile-lang-dropdown.open {
+  max-height: 200px;
+  padding-top: 12px;
+}
+
+.mobile-login-dropdown {
+  max-height: 0;
+  padding-top: 0;
+  transition: max-height 0.4s ease-in-out, padding 0.4s ease-in-out;
+  overflow: hidden;
+}
+
+.mobile-login-dropdown.open {
+  max-height: 300px;
+  padding-top: 12px;
+}
+
+@media (min-width: 990px) and (max-width: 1200px) {
+  .navbar-brand {
+    margin-right: 0;
+  }
+  .navbar-nav {
+    gap: 0px;
+  }
+  .find-dentist-btn {
+    padding: 10px;
+  }
+}
+@media (min-width: 1201px) {
+  .navbar-nav {
+    gap: 16px;
+  }
+  .find-dentist-btn {
+    padding: 16px;
+  }
+}

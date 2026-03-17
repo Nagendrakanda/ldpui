@@ -1,0 +1,154 @@
+/* default button */
+.responsive-btn {
+	display: block;
+	width: 8rem;
+	text-align: center;
+	padding: 14px;
+	border-radius: 8px;
+	background-color: #eeeff0ff;
+	color: #000;
+	border: 1px solid #ccc;
+	transition: all 0.3s ease;
+}
+
+/* hover effect for all buttons */
+.responsive-btn:hover {
+	background-color: #444;
+	color: #fff;
+	border-color: #444;
+}
+
+.secure-doc-btn {
+	min-height: 3.5rem;
+}
+.secure-doc-btn-content {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+/* Desktop styles */
+@media (min-width: 768px) {
+	.responsive-btn {
+		display: inline-block;
+		max-width: 220px !important;
+	}
+}
+
+/* create account button */
+.responsive-btn.create-account {
+	background-color: #717371ff;
+	color: #fff;
+}
+
+@media (max-width: 767px) {
+	.responsive-btn.create-account {
+		width: 200px;
+		display: block;
+	}
+	.secure-doc-btn {
+	min-height: 56px;
+}
+ .find-dentist-section {
+    align-items: center;
+  }
+}
+
+/* hover effect for create account button */
+.responsive-btn.create-account:hover {
+	background-color: #444;
+	color: #fff;
+}
+
+@media (max-width: 767px) {
+@media (max-width: 767px) {
+	.secure-doc-btn {
+		width: 180px;
+		height: 56px;
+		display: block;
+		margin: 0 auto 0 auto;
+	}
+}
+}
+
+/*find dentist img*/
+.responsive-img {
+	width: 100%;
+	max-width: 380px;
+	height: 200px;
+}
+
+@media (min-width: 768px) {
+	.responsive-img {
+		height: 180px;
+	}
+	.secure-image{
+		margin-top: 75px;
+	}
+}
+
+/*mobile-app card*/
+.custom-card {
+	padding: 60px;
+	max-width: 400px;
+	/* margin-left; */
+}
+
+@media (max-width: 768px) {
+	.custom-card {
+		padding: 30px;
+	}
+}
+
+.description-text p b {
+	color: var(--color-foundation-blue);
+	font-weight: 500;
+}
+
+.description-text h6 a {
+	color: var(--color-foundation-blue);
+	line-height: 1.5rem;
+}
+
+.description-text p b:hover {
+	color: var(--color-navigation-blue);
+}
+
+.description-text h6 a:hover {
+	color: var(--color-navigation-blue);
+}
+
+@media (max-width: 768px) {
+	.custom-card {
+		padding: 30px;
+	}
+}
+.secure-doc-section {
+	width: 66%;
+}
+
+.secure-doc-section p {
+	margin-bottom: 30px;
+}
+.secure-doc-section a {
+	margin-top: 10px;
+}
+.secure-doc-section p:last-of-type {
+	margin-bottom: 0;
+}
+
+@media (max-width: 1024px) {
+	.secure-doc-section {
+		width: 100%;
+	}
+}
+.secure-doc-image {
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 767px) {
+  .secure-doc-image {
+    height: 353.15px;
+    object-fit: cover;
+  }
+}

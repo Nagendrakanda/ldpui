@@ -1,0 +1,20 @@
+.sitemap-title {
+  font-size: 1.5rem !important;
+  line-height: 1.4;
+  color: #3352a3;
+  font-weight: 600 !important;
+}
+
+
+.sitemap-link {
+  transition: color 0.2s ease-in-out;
+  word-break: break-word;
+}
+
+.sitemap-link:hover {
+  color: #2563eb !important;
+  text-decoration: underline !important;
+}
+
+  
+  

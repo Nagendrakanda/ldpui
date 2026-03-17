@@ -1,0 +1,246 @@
+/* Dropdown button icon rotation */
+.dropdown-icon {
+	box-sizing: border-box;
+	width: 20px;
+	height: 20px;
+	flex: 0 0 20px;
+	padding: 2px 4px;
+	transition: transform 0.3s ease;
+	color: #41419550;
+}
+.dropdown-background {
+	background-color: #f0f0f0;
+	padding: 1.25rem;
+}
+.dropdown-lable-name {
+	color: #4c4c67;
+	font-size: 14px !important;
+	font-weight: 500;
+	display: flex;
+	align-items: flex-start;
+}
+.form-group {
+	display: flex;
+	flex-direction: column;
+}
+.card-background {
+	background-color: #72acc21a;
+	padding: 1.25rem;
+	border: 1px solid transparent;
+}
+
+.card-background:hover {
+	border-color: 5px var(--bs-primary);
+}
+.card-name-content p {
+	margin-bottom: 0.2rem;
+	overflow-wrap: anywhere;
+}
+.top-content p {
+	margin-top: 0;
+	font-weight: 400;
+	color: #4c4c67;
+	margin-bottom: 1.25rem;
+}
+
+.top-content p:last-child {
+	margin-bottom: 0;
+}
+.top-content a {
+	font-size: 1.125rem;
+}
+
+.drop-downs h4 {
+	font-size: 1.75rem;
+	margin-bottom: 1.25rem;
+}
+
+.card-back-black {
+	background-color: #f8fcff;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-background p:last-child {
+	margin-bottom: 0;
+}
+.dropdown-icon.open {
+	font-size: 20px;
+	width: 20px;
+	transform: rotate(180deg);
+}
+.top-content {
+	margin-bottom: 1.875rem !important;
+}
+/* Dropdown menu */
+.dropdown-menu,
+.custom-dropdown {
+	max-height: 16.875rem;
+	overflow-y: auto;
+	scrollbar-width: thin;
+}
+
+.drop-down-content {
+	padding-bottom: 5%;
+}
+
+/* Force single row */
+.custom-scroll-tabs {
+	flex-wrap: nowrap !important;
+	overflow-x: auto;
+	overflow-y: hidden;
+	white-space: nowrap;
+	-webkit-overflow-scrolling: touch;
+	scrollbar-width: none;
+}
+
+.custom-scroll-tabs::-webkit-scrollbar {
+	display: none;
+}
+
+.custom-scroll-tabs .nav-item {
+	flex: 0 0 auto;
+}
+
+.bootstrap-nav-tabs .nav-tabs .nav-link {
+	margin-bottom: -1px;
+	background: none;
+	border: 1px solid transparent;
+	border-top-left-radius: 0.375rem;
+	border-top-right-radius: 0.375rem;
+	color: var(--bs-nav-link-color);
+}
+
+.bootstrap-nav-tabs .nav-tabs .nav-link:hover,
+.bootstrap-nav-tabs .nav-tabs .nav-link:focus {
+	border-color: #e9ecef #e9ecef #dee2e6;
+}
+
+.bootstrap-nav-tabs .nav-tabs .nav-link.active,
+.bootstrap-nav-tabs .nav-tabs .nav-item.show .nav-link {
+	color: red;
+	background-color: var(--bs-body-bg);
+	border-color: #dee2e6 #dee2e6 var(--bs-body-bg);
+}
+
+/* Custom Tab Styling - Active/Inactive */
+.custom-tab-item {
+	padding: 0 !important;
+}
+
+/* Base (inactive) */
+.custom-tab-button {
+	color: #43486980 !important;
+	border: none;
+	background-color: transparent;
+	padding: 0.5rem 1rem;
+	font-size: 1.125rem;
+	font-weight: 500;
+}
+
+/* Inactive hover / focus — stay secondary */
+.custom-tab-button:hover,
+.custom-tab-button:focus {
+	color: #6c757d !important;
+	background-color: transparent;
+	box-shadow: none;
+}
+
+.custom-tab-button.active {
+	color: #3352a3 !important;
+	font-weight: 600;
+}
+
+.hover-card :hover {
+	border: 1px solid var(--bs-primary) !important;
+}
+.grievance-card {
+	margin-top: 2.5rem;
+}
+@media (max-width: 768.1px) {
+	.grievance-card {
+		margin-top: 1.25rem;
+	}
+}
+.data-heading {
+	font-size: 2.75rem !important;
+	line-height: 3.375rem;
+	margin-top: 1.875rem;
+	margin-bottom: 1rem;
+}
+.data-heading:first-child {
+	margin-top: 0;
+}
+@media (max-width: 1024.1px) {
+	.data-heading {
+		font-size: 2.125rem !important;
+		line-height: 2.75rem !important;
+		margin-bottom: 1rem;
+		margin-top: 1.5rem;
+	}
+
+	.data-heading:first-child {
+		margin-top: 0;
+	}
+}
+
+.fg-section p b {
+	font-size: 1.5rem !important;
+	margin-bottom: 6px !important;
+}
+
+.fg-section p {
+	margin-bottom: 0;
+}
+
+.fg-section {
+	margin-top: 1.875rem;
+}
+
+.contact-list {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.contact-item {
+	display: block;
+}
+
+.contact-item-body {
+	position: relative;
+	padding-left: 3.25rem;
+	color: #4c4c67;
+}
+
+.contact-item-body .rich-inline-icon {
+	position: absolute;
+	left: 0;
+	top: 0.1rem;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 2.25rem;
+	height: 2.25rem;
+}
+
+.contact-item-body p {
+	margin-bottom: 0.2rem;
+	font-size: 18px;
+	line-height: 24px;
+}
+
+.contact-item-title {
+	color: var(--color-foundation-blue);
+	font-weight: 600;
+	margin-bottom: 0.25rem;
+	font-size: 20px;
+	line-height: 30px;
+}
+
+.contact-item-details p {
+	margin-bottom: 0.2rem;
+}
+.text-blue p {
+	font-size: 24px;
+	line-height: 34px;
+}

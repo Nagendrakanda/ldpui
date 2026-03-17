@@ -1,0 +1,128 @@
+.news-section {
+	padding-top: 6.25rem;
+	padding-bottom: 6.25rem;
+}
+
+.home-news-header-section {
+	margin-bottom: 3.75rem;
+}
+.home-news-button-section {
+	margin-top: 3.75rem;
+}
+@media (max-width: 480px) {
+	.news-section {
+		padding-top: 2.5rem;
+		padding-bottom: 2.5rem;
+	}
+}
+.news-heading {
+	font-size: 3rem;
+	font-weight: 500;
+}
+
+.news-description {
+	font-size: 1rem;
+	font-weight: 500;
+}
+
+.latest-news-heading {
+	font-size: 2.75rem;
+	line-height: 54px;
+}
+
+.news-button {
+	font-size: 1.125rem !important;
+	line-height: 1.5rem;
+	font-weight: 600 !important;
+	padding: 1rem 2.5rem !important;
+}
+
+.newscard-title {
+	font-size: 1.125rem;
+	font-weight: 500 !important;
+	line-height: 1.5rem;
+}
+
+.newscard-description {
+	font-size: 0.875rem;
+	font-weight: 400;
+}
+
+.newscard-button {
+	font-size: 1.125rem;
+	text-decoration: underline;
+	line-height: 1.5rem;
+	font-weight: 700;
+}
+.news-date {
+	font-size: 1rem;
+	line-height: 1.25rem;
+}
+
+/* tab */
+@media (max-width: 1023.98px) {
+	.latest-news-heading {
+		font-size: 2.125rem !important;
+		line-height: 2.75rem;
+	}
+	.news-date {
+		font-size: 0.875rem;
+		line-height: 1.25rem;
+	}
+	.home-news-header-section {
+		margin-bottom: 2rem;
+		text-align: left;
+	}
+	.home-news-button-section {
+		margin-top: 2rem;
+	}
+}
+/* mobile */
+@media (max-width: 30rem) {
+	.news-heading {
+		font-size: 1.5rem;
+		font-weight: 600;
+	}
+
+	.news-description {
+		font-size: 1.125rem;
+		font-weight: 500;
+	}
+
+	.news-button {
+		font-size: 1rem;
+		font-weight: 600;
+	}
+
+	.newscard-title {
+		font-size: 1.125rem;
+		font-weight: 400;
+		line-height: 1.3rem;
+	}
+
+	.newscard-description {
+		font-size: 0.875rem;
+	}
+
+	.latest-news-heading {
+		font-size: 2.125rem !important;
+	}
+	.newscard-button {
+		font-size: 1rem;
+	}
+}
+
+.bg-secondary-soft {
+	background-color: rgba(114, 172, 194, 0.001);
+}
+
+.newscard-button:hover,
+.newscard-button:focus {
+	text-decoration: none;
+}
+
+@media (min-width: 1024px) {
+	.home-news-header-section {
+		text-align: center !important;
+	}
+}

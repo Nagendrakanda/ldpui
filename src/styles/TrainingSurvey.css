@@ -1,0 +1,14 @@
+.compliance-title {
+  font-weight: 500;
+  font-size: 1.25rem;
+}
+
+.field-label {
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+
+.form-check-input[type="radio"] {
+  accent-color: var(--color-deep-blue);
+  border: 0.15rem solid #3352a340
+}

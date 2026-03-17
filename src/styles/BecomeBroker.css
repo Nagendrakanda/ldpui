@@ -1,0 +1,27 @@
+/* button css  */
+.button-fullwidth {
+  width: auto !important;
+  display: inline-block !important;
+}
+
+/* Mobile only */
+@media (max-width: 767.98px) {
+  .button-fullwidth {
+    width: 100% !important;
+    display: block !important;
+  }
+}
+
+.ellipse {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ellipse-heading {
+  display: -webkit-box;
+  line-clamp: 4;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

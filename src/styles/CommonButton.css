@@ -1,0 +1,31 @@
+.btn-link.custom-link {
+  text-decoration: none !important;
+}
+
+.btn-link.custom-link:hover {
+  text-decoration: underline !important;
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--text-link) !important;
+  color: var(--color-white) !important;
+}
+
+.btn-common {
+  transition: all 0.2s ease-in-out;
+  width: var(--btn-width, auto);
+  font-size: var(--btn-font-size, inherit);
+  padding: var(--btn-padding, initial);
+}
+
+.btn-common[data-width] {
+  width: attr(data-width);
+}
+
+.btn-common[data-font-size] {
+  font-size: attr(data-font-size);
+}
+
+.btn-common[data-padding] {
+  padding: attr(data-padding);
+}

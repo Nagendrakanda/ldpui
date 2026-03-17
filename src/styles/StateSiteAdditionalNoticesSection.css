@@ -1,0 +1,14 @@
+.notice-card-space{
+margin-bottom: 3.75rem !important;
+}
+.addtional-notice-card{
+margin-bottom: 3.75rem !important
+}
+@media (max-width: 768px) {
+  .notice-card-space{
+    margin-bottom: 1.875rem !important;
+  }
+  .addtional-notice-card {
+      margin-bottom: 2.1875rem !important;
+  }
+}

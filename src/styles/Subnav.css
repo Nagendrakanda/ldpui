@@ -1,0 +1,302 @@
+.subnavbar-link {
+	font-weight: 400;
+	font-size: 0.875rem;
+	transition: font-weight 0.2s ease;
+	color: #4c4c67;
+}
+
+.subnavbar-link-active {
+	font-weight: 600;
+}
+
+/* Remove focus outline/border for mouse clicks, keep it for keyboard users */
+.subnavbar-desktop .btn:focus:not(:focus-visible),
+.subnavbar-desktop .subnav-item:focus:not(:focus-visible),
+.subnavbar-dropdown-item:focus:not(:focus-visible),
+.subnavbar-mobile-button:focus:not(:focus-visible),
+.subnavbar-mobile-dropdown-item:focus:not(:focus-visible) {
+	outline: none;
+	box-shadow: none;
+	border-color: transparent !important;
+}
+
+/* Keyboard-only focus styles (visible when navigating with Tab/keyboard) */
+.subnavbar-desktop .btn:focus-visible,
+.subnavbar-desktop .subnav-item:focus-visible {
+	outline: 2px solid #333;
+	outline-offset: 2px;
+}
+
+.subnavbar-mobile-button:focus-visible,
+.subnavbar-mobile-dropdown-item:focus-visible {
+	outline: 2px solid #4c4c67;
+	outline-offset: 2px;
+}
+
+.subnavbar-desktop .btn:active {
+	outline: none;
+}
+
+.subnavbar-desktop {
+	min-height: 42px;
+	display: flex;
+	align-items: center;
+}
+
+.subnavbar-desktop .container-xxl {
+	display: flex;
+	align-items: center;
+	gap: 0.25rem;
+}
+
+.subnavbar-desktop.subnav-align-left .container-xxl {
+	justify-content: flex-start;
+}
+
+.subnavbar-desktop.subnav-align-center .container-xxl {
+	justify-content: center;
+}
+
+.subnavbar-desktop.subnav-align-right .container-xxl {
+	justify-content: flex-end;
+}
+
+.subnavbar-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.3rem;
+	padding: 0.25rem 0.75rem;
+	font-size: 0.875rem;
+	line-height: 18px;
+	vertical-align: middle;
+}
+
+/* Remove Bootstrap default dropdown arrow */
+.subnavbar-toggle::after {
+	display: none !important;
+}
+
+.subnavbar-toggle:focus-visible {
+	outline: 2px solid #333;
+	outline-offset: 2px;
+	border-radius: 0.5rem;
+}
+
+.subnavbar-toggle-active {
+	font-weight: 600 !important;
+}
+
+.subnavbar-chevron {
+	box-sizing: border-box;
+	font-size: 0.625rem;
+	transition: transform 0.2s ease;
+	height: 1rem;
+	width: 1rem;
+	padding: 2px;
+	margin-top: 1px;
+	padding-left: 0;
+	opacity: 0.5;
+}
+
+.subnavbar-chevron-open {
+	transform: rotate(180deg);
+}
+
+.subnavbar-dropdown {
+	color: #4c4c67;
+	background-color: #fff;
+	border: 1px solid #e0e0e0;
+	border-radius: 0.25rem;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	z-index: 1000;
+	min-width: 220px;
+	max-width: 360px;
+	width: max-content;
+}
+
+.subnavbar-dropdown-item {
+	font-size: 0.875rem !important;
+	padding: 0.5rem 1rem;
+	color: var(--text-heading-primary) !important;
+	transition: all 0.2s ease;
+	text-decoration: none !important;
+	display: block;
+	cursor: pointer;
+	white-space: normal;
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}
+
+.subnavbar-dropdown-item:hover {
+	background-color: #700f0f1a !important;
+}
+
+.subnavbar-dropdown-item:focus-visible {
+	background-color: #72acc21a;
+	outline: none;
+}
+
+.subnav-tab-focus .subnavbar-dropdown-item:focus-visible {
+	outline: 2px solid #4c4c67;
+	outline-offset: -2px;
+}
+
+.subnavbar-dropdown-item-active {
+	background-color: #72acc21a;
+}
+
+/* Mobile Navigation Styles */
+.subnavbar-mobile {
+	position: relative;
+	overflow: visible;
+	min-width: none;
+	display: flex;
+	align-items: center;
+}
+
+.subnav-item {
+	font-size: 0.875rem !important;
+	color: var(--text-heading-primary) !important;
+	line-height: 18px;
+}
+
+.subnav-item,
+.subnavbar-toggle {
+	max-width: 240px !important;
+	white-space: normal;
+	overflow-wrap: break-word;
+	word-break: break-word;
+}
+
+.subnavbar-mobile-button {
+	color: #4c4c67;
+	font-weight: 600;
+	font-size: 0.875rem;
+	z-index: 1000;
+	transition: all 0.2s ease;
+	cursor: pointer;
+	background-color: transparent;
+}
+
+/* Remove Bootstrap default dropdown arrow */
+.subnavbar-mobile-button::after {
+	display: none !important;
+}
+
+.subnavbar-mobile-button:hover,
+.subnavbar-mobile-button.show,
+.subnavbar-mobile-button[aria-expanded="true"] {
+	background-color: #f8f9fa;
+	color: #4c4c67 !important;
+}
+
+.subnavbar-mobile-button:focus-visible {
+	background-color: #f8f9fa;
+	outline: 2px solid #4c4c67;
+	outline-offset: 2px;
+	color: #4c4c67 !important;
+}
+
+.subnavbar-mobile-chevron {
+	font-size: 0.625rem;
+	transition: transform 0.2s ease;
+}
+
+.subnavbar-mobile-chevron-open {
+	transform: rotate(180deg);
+}
+
+.subnavbar-mobile-dropdown-backdrop {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 999;
+	background-color: transparent;
+}
+
+.subnavbar-mobile-dropdown-wrapper {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	right: 0;
+	width: 100%;
+	margin-top: 0.5rem;
+	max-width: 100%;
+	overflow-x: hidden;
+	z-index: 1000;
+}
+
+.subnavbar-mobile-dropdown {
+	all: unset;
+	background-color: #fff;
+	z-index: 1001;
+	max-height: 70vh;
+	overflow-y: auto;
+	width: 97%;
+	box-sizing: border-box;
+	overflow-x: hidden;
+	position: relative;
+	display: block;
+	border: 1px solid #e0e0e0;
+	border-radius: 0.25rem;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.subnavbar-mobile-dropdown-item {
+	font-size: 0.875rem;
+	padding: 0.5rem 0.75rem;
+	color: #666;
+	transition: all 0.2s ease;
+	display: block;
+	text-decoration: none !important;
+	word-wrap: break-word;
+	overflow-wrap: break-word;
+	max-width: 100%;
+	cursor: pointer;
+}
+
+.subnavbar-mobile-dropdown-item:hover {
+	background-color: #f8f9fa;
+	color: #4c4c67;
+}
+
+.subnavbar-mobile-dropdown-item:focus-visible {
+	background-color: #f0f0f0;
+	color: #4c4c67;
+	outline: 2px solid #4c4c67;
+	outline-offset: -2px;
+}
+
+.subnavbar-mobile-dropdown-item:active {
+	color: #4c4c67 !important;
+}
+
+.subnavbar-mobile-dropdown-item-active {
+	color: #4c4c67;
+	font-weight: 600;
+	background-color: #f8f9fa;
+}
+
+/* Screen reader only text */
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border-width: 0;
+}
+
+.subnavbar-desktop .subnavbar-item:first-child {
+	padding-left: 0 !important;
+}
+
+.subnavbar-desktop .subnavbar-item:first-child .subnavbar-toggle,
+.subnavbar-desktop .subnavbar-item:first-child .subnav-item {
+	padding-left: 0;
+}

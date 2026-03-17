@@ -1,0 +1,8 @@
+.dropdown {
+
+    max-height: 250px;
+}
+
+.point {
+    cursor: pointer !important;
+}

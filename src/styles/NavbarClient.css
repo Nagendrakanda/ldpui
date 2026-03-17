@@ -1,0 +1,394 @@
+:root {
+	--color-deep-blue: #1f1f4f;
+	--color-foundation-blue: #3352a3;
+	--color-white: #ffffff;
+}
+
+.bg-nav {
+	background-color: var(--color-deep-blue) !important;
+}
+
+.btn-primary {
+	background-color: var(--color-foundation-blue) !important;
+}
+
+.navbar {
+	max-height: 80px;
+}
+
+.content-container {
+	padding: 0% 5vw;
+}
+
+.desktop-search {
+	min-width: 14%;
+	height: 48px !important;
+}
+
+.desktop-search-input {
+	width: 85%;
+	margin-left: 2px;
+}
+.desktop-search-input:focus {
+	outline: none;
+	box-shadow: none;
+	border-color: transparent;
+}
+.fd-btn {
+	height: 48px !important;
+	font-size: 1.125rem;
+	line-height: 1.5rem;
+	min-width: 120px;
+	padding: 12px 20px !important;
+	font-weight: 500 !important;
+	margin-left: 0.6rem;
+}
+
+.fd-btn:hover {
+	background-color: #1d3268 !important;
+}
+
+.bg-secondary {
+	background-color: var(--color-white);
+}
+
+.notification-banner {
+	height: 40px;
+}
+
+.mobile-offcanvas {
+	visibility: hidden;
+	transition:
+		transform 0.3s ease-in-out,
+		visibility 0.3s;
+	transform: translateX(100%);
+	background-color: var(--color-white);
+}
+
+.mobile-offcanvas.show {
+	visibility: visible;
+	transform: translateX(0);
+}
+
+.mobile-search-input {
+	font-size: 14px;
+}
+
+.mobile-menu-item {
+	font-size: 18px;
+	color: var(--color-deep-blue) !important;
+	font-weight: 400 !important;
+	line-height: 1.5rem;
+}
+
+.mobile-active {
+	font-weight: 600 !important;
+}
+
+.mobile-icon {
+	margin-bottom: 4px;
+}
+
+.mobile-submenu-link {
+	font-size: 18px;
+	color: var(--color-deep-blue) !important;
+	line-height: 1.5rem;
+}
+
+.mobile-chevron {
+	font-size: 12px;
+	color: #4a5cb4;
+	transition: transform 0.3s ease;
+}
+
+.mobile-accordion-content {
+	max-height: 0;
+	transition: max-height 0.3s ease-in-out;
+}
+
+.mobile-accordion-content.mobile-accordion-open {
+	max-height: 500px;
+}
+
+.sub-menu-item {
+	font-size: 12px;
+}
+
+.mobile-find-dentist-btn {
+	background-color: var(--color-foundation-blue);
+	color: var(--color-white);
+	font-size: 18px;
+	border: none;
+	border-radius: 3px;
+	padding: 10px;
+	height: 46px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.mobile-find-dentist-btn:hover {
+	background-color: #3d4d99;
+	color: var(--color-white);
+}
+
+.mobile-btn-text {
+	font-size: 16px;
+}
+
+.dropup .dropdown-menu {
+	top: auto !important;
+	bottom: 100% !important;
+	margin-bottom: 6px;
+}
+
+.chevron-transition {
+	transition: transform 0.3s ease;
+	width: 16px;
+	height: 16px;
+	padding: 1px;
+}
+
+.chevron-rotate {
+	transform: rotate(180deg);
+}
+
+.chevron-small {
+	height: 1rem;
+	width: 1rem;
+	font-size: 16px;
+	box-sizing: border-box;
+}
+
+.mobile-chevron-small {
+	width: 1rem;
+	height: 1rem;
+}
+
+.nav-text:hover {
+	border-bottom: 3px solid #9c9cd1;
+}
+
+.login-dropdown {
+	right: 0;
+	left: auto;
+	max-width: 260px;
+}
+
+.login-dropdown .dropdown-item {
+	white-space: normal;
+	line-height: 1.2;
+}
+
+.mobile-dropdown-menu .dropdown-item {
+	white-space: normal;
+	line-height: 1.2;
+}
+
+.mobile-dropdown-menu {
+	max-width: 100%;
+}
+
+.btn-close {
+	color: white !important;
+}
+.bg-subnav-heading {
+	background: #d1d5db66;
+	font-size: 16px;
+}
+
+.submenu-links {
+	background: #edeef1;
+}
+
+.submenu-links-scrollable {
+	max-height: 18rem;
+	overflow-y: auto;
+}
+
+.submenu-dropdown {
+	max-height: 0;
+	opacity: 0;
+	overflow: hidden;
+	transition:
+		max-height 0.3s ease-in-out,
+		opacity 0.2s ease-in-out;
+}
+
+.submenu-dropdown.mobile-accordion-open {
+	max-height: 600px;
+	pointer-events: auto;
+
+	opacity: 1;
+}
+.active-pill {
+	background-color: rgba(255, 255, 255, 0.15);
+}
+
+.nav-item {
+	padding: 8px 12px;
+}
+.chevron-rotate-right {
+	width: 16px;
+	height: 16px;
+	padding: 4px;
+}
+.search-icon {
+	width: 24px;
+	height: 24px;
+	padding: 4px;
+}
+@media (max-width: 768px) {
+	.fd-btn {
+		height: 44px !important;
+		font-size: 18px;
+		min-width: 150px;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+	}
+}
+/* Desktop language & login dropdowns */
+.header-dropdown:focus-visible,
+.header-dropdown button:focus-visible {
+	outline: none;
+	border-color: var(--color-foundation-blue) !important;
+	box-shadow: none;
+}
+
+.header-dropdown {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.375rem;
+	color: var(--text-heading-primary) !important;
+	padding: 0.25rem 0.5rem !important;
+	border-radius: 999px;
+	border: 2px solid transparent !important;
+	box-sizing: border-box;
+	line-height: 1;
+}
+
+.nav-dropdown-item {
+	font-size: 16px !important;
+	margin: 2px 0;
+}
+
+html.nav-scroll-lock,
+body.nav-scroll-lock {
+	overflow: hidden;
+}
+
+body.nav-scroll-lock {
+	position: fixed;
+	width: 100%;
+}
+
+/* Mobile language & login triggers */
+.mobile-lang-login-btn:focus-visible,
+.dropdown-container:focus-visible {
+	outline: 2px solid var(--color-foundation-blue);
+	outline-offset: 3px;
+	border-radius: 4px;
+}
+
+/* Mobile offcanvas focus states */
+.mobile-back-btn:focus-visible,
+.mobile-menu-item:focus-visible,
+.mobile-submenu-link:focus-visible,
+.mobile-dropdown-item:focus-visible,
+.mobile-find-dentist-btn:focus-visible {
+	outline: none;
+	box-shadow: 0 0 0 2px var(--color-foundation-blue) inset;
+	border-radius: 6px;
+}
+
+/* iOS Safari color normalization for mobile dropdowns */
+@supports (-webkit-touch-callout: none) {
+	.mobile-lang-login-btn {
+		color: var(--text-heading-primary) !important;
+		-webkit-text-fill-color: var(--text-heading-primary);
+		background-color: transparent;
+	}
+
+	.mobile-dropdown-menu {
+		background-color: #ffffff;
+	}
+
+	.mobile-dropdown-menu .dropdown-item {
+		color: #0f1042 !important;
+		-webkit-text-fill-color: #0f1042;
+	}
+}
+
+.curr-persona {
+	border-bottom: 3px solid #9c9cd1;
+}
+
+.nav-text {
+	padding: 2px 0;
+	font-size: 1.125rem;
+	line-height: 1.5rem;
+}
+
+.mobile-lang-dropdown {
+	all: unset !important;
+}
+
+.dropdown-container {
+	all: unset;
+	display: block;
+	cursor: pointer;
+}
+
+.hamburger-menu-btn:focus:not(:focus-visible) {
+	outline: none;
+	box-shadow: none;
+}
+
+.hamburger-menu-btn:focus-visible {
+	outline: none;
+	box-shadow: 0 0 0 3px var(--color-white);
+	border-radius: 0.375rem;
+}
+
+.hamburger-menu-btn {
+	height: 44px !important;
+}
+.mobile-search-bar {
+	height: 46px;
+}
+
+.mobile-search-bar-input:focus:not(:focus-visible) {
+	outline: none;
+	box-shadow: none;
+	border-color: #dee2e6;
+}
+
+.mobile-search-bar-input:focus-visible {
+	outline: 2px solid #333;
+	outline-offset: 2px;
+}
+
+/* When dropdown is NOT open, hide items from keyboard */
+.submenu-dropdown:not(.mobile-accordion-open) {
+	pointer-events: none;
+}
+
+@media (max-width: 1023.9px) {
+	.navbar-logo {
+		width: 146px;
+		height: 34px;
+	}
+}
+
+.desktop-search button:focus-visible,
+.mobile-search-bar button:focus-visible {
+	outline: 2px solid var(--color-foundation-blue);
+	outline-offset: 2px;
+	height: 30px !important;
+}
+.banner-text {
+	font-size: 1rem;
+	line-height: 20px;
+}

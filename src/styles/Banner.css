@@ -1,0 +1,120 @@
+.banner-wrapper {
+	width: 100%;
+	height: 265px;
+	overflow: hidden;
+	position: relative;
+}
+.banner-wrapper img {
+	object-fit: cover;
+	object-position: 80% center;
+}
+.banner-gradient {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+
+	background: linear-gradient(270deg, rgba(15, 16, 66, 0) 0%, rgba(15, 16, 66, 0.7) 100%);
+
+	pointer-events: none;
+}
+.banner-image {
+	object-fit: cover;
+	width: 100%;
+	object-position: center 30%;
+}
+
+.banner-content {
+	position: absolute;
+	inset: 0;
+	z-index: 2;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	color: #fff;
+	max-width: 1600px;
+}
+
+.banner-title {
+	font-size: 3.25rem;
+	font-weight: 600;
+	max-width: 800px;
+	line-height: 64px;
+}
+
+.banner-logo {
+	width: auto;
+	height: 54px;
+	max-width: min(26rem, 100%);
+	object-fit: contain;
+}
+
+.banner-subtitle {
+	font-size: clamp(1rem, 1.5vw, 1.25rem);
+	max-width: 500px;
+	margin-top: 0.5rem;
+}
+
+@media (max-width: 767.9px) {
+	.banner-wrapper {
+		aspect-ratio: 16 / 3;
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+	}
+
+	.banner-image {
+		object-fit: cover;
+		width: 100%;
+		object-position: center 30%;
+	}
+
+	.banner-content {
+		justify-content: flex-end;
+		padding-bottom: 2rem;
+	}
+}
+@media (max-width: 1023.98px) {
+	.banner-title {
+		font-size: 2.375rem !important;
+	}
+
+	.banner-mobile-title-container {
+		background: #4763ac;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		min-height: 6.5rem;
+	}
+
+	.banner-mobile-title {
+		color: var(--color-white);
+		font-weight: 600;
+		padding: 1.375rem 0;
+		font-size: 2.375rem;
+		line-height: 3rem;
+	}
+
+	.banner-mobile-logo {
+		width: auto;
+		height: 44px !important;
+		max-width: min(13.75rem, calc(100% - 1.5rem));
+		object-fit: contain;
+		margin: 0.75rem auto;
+	}
+	.banner-logo {
+		height: 44px;
+	}
+	.banner-wrapper {
+		height: 230px;
+	}
+
+	.banner-wrapper img {
+		object-position: 70% center;
+	}
+}
+
+@media (max-width: 576px) {
+	.banner-title {
+		font-size: 2.5rem !important;
+	}
+}

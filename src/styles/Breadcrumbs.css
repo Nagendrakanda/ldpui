@@ -1,0 +1,77 @@
+.breadcrumb {
+	--bs-breadcrumb-divider: none !important;
+	margin-bottom: 0;
+	flex-wrap: nowrap;
+	white-space: nowrap;
+	align-items: center;
+}
+
+.breadcrumb-item a {
+	color: #333;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.breadcrumb-item a:hover {
+	text-decoration: underline;
+}
+
+.bg-breadcrumbs {
+	border-bottom: 0.0625rem solid #3352a31a;
+	font-size: 0.875rem !important;
+	display: flex;
+	align-items: center;
+}
+
+.mobile-breadcrumb {
+	padding-bottom: 0.0625rem;
+}
+
+.nav-container {
+	padding: 0% 5vw;
+}
+
+.icon-props {
+	font-size: 0.625rem;
+	color: #3352a380;
+}
+.breadcrumb-title {
+	font-size: 0.875rem;
+	font-weight: 500;
+}
+
+.breadcrumb-current {
+	flex: 1 1 auto;
+	display: flex;
+	align-items: center;
+	min-width: 0;
+}
+
+.breadcrumb-current-label {
+	display: inline-block;
+	max-width: 100%;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.breadcrumb-item {
+	white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+	.breadcrumb {
+		flex-wrap: wrap;
+		white-space: normal;
+	}
+
+	.breadcrumb-item,
+	.breadcrumb-item a {
+		white-space: normal;
+	}
+}
+
+@media (max-width: 768px) {
+	.icon-props {
+		padding: 0 0.125rem;
+	}
+}

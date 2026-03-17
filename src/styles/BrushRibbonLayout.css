@@ -1,0 +1,148 @@
+.img-box-wrapper {
+	width: 100%;
+	height: auto;
+}
+.img-box {
+	position: relative;
+	width: 100%;
+	height: clamp(260px, 46vw, 500px);
+	overflow: hidden;
+	object-fit: cover;
+}
+
+@media (max-width: 575.98px) {
+	.img-box {
+		height: 360px;
+	}
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+	.img-box {
+		height: 500px;
+	}
+}
+
+@media (min-width: 768px) and (max-width: 1023.98px) {
+	.img-box {
+		height: 600px;
+	}
+}
+
+@media (min-width: 1024px) and (max-width: 1199.98px) {
+	.img-box {
+		height: 420px;
+	}
+}
+
+@media (min-width: 1200px) {
+	.img-box {
+		height: 500px;
+	}
+}
+
+.brush-primary-image {
+	object-fit: cover;
+	object-position: center;
+}
+.primary-content h2 {
+	color: var(--color-foundation-blue);
+	font-size: 2.75rem;
+	line-height: 3.375rem;
+	font-weight: 600;
+	margin-bottom: 1.875rem;
+}
+
+@media (max-width: 1200px) {
+	.img-box-wrapper {
+		width: 100%;
+		height: auto;
+	}
+}
+
+@media (max-width: 768px) {
+	.img-box-wrapper {
+		width: 100%;
+		height: auto;
+	}
+}
+@media (max-width: 1024px) {
+	.primary-content h2 {
+		color: var(--color-foundation-blue);
+		font-size: 2.125rem;
+		line-height: 2.75rem;
+		margin-bottom: 1.875rem;
+		font-weight: 600;
+	}
+}
+.responsive-title {
+	color: var(--color-foundation-blue);
+	margin-bottom: 1.875rem;
+}
+
+.icon-data {
+	width: 52px;
+	height: 52px;
+	font-size: 1.8rem;
+	font-weight: 600;
+	flex-shrink: 0;
+}
+
+.gradient-circle {
+	background: linear-gradient(185deg, rgba(51, 82, 163, 1), rgba(85, 119, 204, 1));
+	border-radius: 50%;
+}
+
+.brush-secondary-image {
+	position: relative;
+	width: 100%;
+	max-width: 29rem;
+	height: 52px;
+	display: flex;
+	justify-content: center;
+}
+
+.brush-secondary-image-img {
+	object-fit: contain;
+	margin-bottom: 25px;
+}
+
+@media (min-width: 1024px) {
+	.brush-cards-wrapper {
+		padding-left: 5%;
+	}
+}
+
+.brush-card {
+	min-height: 73px;
+	width: 100%;
+	max-width: 29rem;
+	padding: 12px 20px;
+	border: 0.67px solid #e6eeff;
+	display: flex;
+	align-items: flex-start;
+	flex-wrap: nowrap;
+	gap: 0.75rem;
+	border-radius: 0.875rem;
+}
+
+.brush-card > div {
+	min-width: 0;
+}
+
+.brush-card h6 {
+	font-size: 18px;
+	word-wrap: break-word;
+	overflow-wrap: break-word;
+}
+
+.brush-card .text-muted {
+	word-break: break-word;
+	overflow-wrap: anywhere;
+	white-space: normal;
+}
+.brush-card .flex-grow-1 {
+	min-width: 0;
+}
+.primary-content p {
+	margin-bottom: 30px;
+}

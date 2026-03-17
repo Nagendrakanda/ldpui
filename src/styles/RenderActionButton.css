@@ -1,0 +1,111 @@
+.rich-text-reset > *:last-child {
+	margin-bottom: 0;
+}
+
+@media (max-width: 1023.98px) {
+	.rich-text-reset > *:last-child {
+		margin-bottom: 1rem;
+	}
+}
+
+@media (max-width: 767px) {
+	.rich-text-reset > *:last-child {
+		margin-bottom: 1.25rem;
+	}
+}
+
+.login-button {
+	width: 40%;
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.render-title {
+	font-size: 1.75rem;
+	font-weight: 600;
+	line-height: 2.375rem;
+}
+@media (max-width: 48rem) {
+	.login-button {
+		width: 40%;
+	}
+}
+
+.returning-section {
+	margin: 0.75rem 0;
+}
+
+/* for all buttons */
+.app-btn {
+	--btn-bg: #466fd8;
+	--btn-bg-hover: #1d3268;
+	--btn-bg-disabled: transparent;
+	--btn-text: #ffffff;
+	--btn-text-disabled: #949191;
+	--btn-focus-ring: rgba(70, 111, 216, 0.35);
+	font-weight: 600;
+	text-decoration: none;
+	transition:
+		background-color 0.2s ease,
+		box-shadow 0.2s ease,
+		color 0.2s ease,
+		border-color 0.2s ease;
+	border: 0.1rem solid transparent;
+	cursor: pointer;
+	word-break: break-word;
+	overflow-wrap: anywhere;
+	min-height: 40px;
+	min-width: 100px;
+}
+
+.app-btn:focus-visible {
+	outline: none;
+	background-color: var(--btn-bg);
+	color: #ffffff;
+
+	box-shadow:
+		0 0 0 0.15rem #ffffff,
+		0 0 0 0.3rem #3352a3;
+}
+
+.app-btn:focus,
+.app-btn:active {
+	color: #ffffff;
+}
+.app-btn:hover:not(:disabled):not(.disabled) {
+	background-color: var(--btn-bg-hover);
+	color: #ffffff;
+}
+
+.app-btn:disabled,
+.app-btn.disabled {
+	background-color: var(--btn-bg-disabled);
+	color: var(--btn-text-disabled);
+	border: 0.15rem dashed var(--btn-text-disabled);
+	cursor: not-allowed;
+	box-shadow: none;
+}
+
+.app-btn--primary {
+	background-color: #3352a3;
+	color: #ffffff;
+}
+
+.app-btn:disabled *,
+.app-btn.disabled * {
+	color: #949191;
+}
+
+.btn-size {
+	height: 3.75rem;
+	min-width: 150px;
+}
+.returning-provider-card {
+	border-radius: 1.25rem !important;
+}
+@media (max-width: 768.1px) {
+	.btn-size {
+		font-size: 18px;
+	}
+}

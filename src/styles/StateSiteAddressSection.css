@@ -1,0 +1,44 @@
+.title-spacing {
+	font-size: 2.75rem;
+	line-height: 3.375rem;
+	margin-bottom: 1.875rem;
+	padding-top: 3.75rem;
+}
+.state-sites-address-divider {
+	width: 75%;
+}
+.contact-section {
+	margin-bottom: 3.75rem;
+	padding-bottom: 2.75rem;
+}
+
+@media (max-width: 768.1px) {
+	.title-spacing {
+		padding-top: 3rem;
+		margin-bottom: 1.5625rem;
+		font-size: 2.125rem;
+		line-height: 2.75rem;
+	}
+	.state-sites-address-divider {
+		width: 100%;
+	}
+	.contact-section {
+		margin-bottom: 1.875rem;
+	}
+	#contact-us.contact-section {
+		margin-bottom: 3rem;
+		padding: 2rem;
+	}
+	.content-gap {
+		gap: 14px;
+	}
+}
+@media (min-width: 768px) and (max-width: 1024.98px) {
+	#contact-us.contact-section {
+		margin-bottom: 3.75rem;
+		padding-bottom: 2.75rem;
+	}
+	.content-gap {
+		gap: 14px;
+	}
+}

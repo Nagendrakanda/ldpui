@@ -1,0 +1,201 @@
+.stepper-container {
+	width: 100%;
+	padding-bottom: 2rem;
+	padding-top: 1.125rem;
+}
+
+.stepper-wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	position: relative;
+	width: 100%;
+	list-style: none;
+	margin: 0;
+	padding: 1.875rem 1.25rem;
+}
+
+.stepper-item {
+	flex: 1 1 0;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	position: relative;
+}
+
+.stepper-step-wrapper {
+	all: unset;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 100%;
+	outline: none;
+	border-radius: 0.5rem;
+	padding: 0.5rem;
+	transition: background-color 0.2s ease;
+}
+
+.stepper-step {
+	position: relative;
+	width: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.stepper-circle {
+	width: 3.125rem;
+	height: 3.125rem;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: var(--color-white);
+	border: 3px solid rgba(51, 82, 163, 0.5);
+	color: rgba(51, 82, 163, 0.5);
+	font-weight: 600;
+	font-size: 18px;
+	position: relative;
+	z-index: 2;
+	transition: all 0.3s ease;
+}
+
+.stepper-circle.active {
+	background-color: white;
+	border: 3px solid #3d5a99;
+	color: #3d5a99;
+}
+
+.stepper-circle.completed {
+	border: 3px solid var(--color-foundation-blue);
+	color: var(--color-foundation-blue);
+}
+
+.stepper-circle svg {
+	font-size: 1.25rem;
+	font-weight: 900;
+}
+
+.stepper-line {
+	position: absolute;
+	top: 1.5625rem;
+	left: 50%;
+	width: 100%;
+	height: 2px;
+	background: repeating-linear-gradient(
+		to right,
+		rgba(51, 82, 163, 0.5) 0,
+		rgba(51, 82, 163, 0.5) 4px,
+		transparent 4px,
+		transparent 8px
+	);
+	z-index: 1;
+	transition: background 0.3s ease;
+}
+
+.stepper-item:last-child .stepper-line {
+	display: none;
+}
+
+.stepper-label {
+	margin-top: 1rem;
+	text-align: center;
+	max-width: 200px;
+}
+
+.stepper-label-text {
+	font-size: 0.875rem;
+	font-weight: 600;
+	color: #3d5a99;
+	margin: 0;
+	line-height: 1.4;
+}
+
+.stepper-description p {
+	margin: 0;
+}
+
+.stepper-description p + p {
+	margin-top: 0.25rem;
+}
+
+@media (max-width: 768.1px) {
+	.stepper-wrapper {
+		padding: 0rem;
+	}
+
+	.stepper-circle {
+		width: 2.5rem;
+		height: 2.5rem;
+		font-size: 1rem;
+		border-width: 2px;
+	}
+
+	.stepper-circle svg {
+		font-size: 1rem;
+	}
+
+	.stepper-line {
+		top: 1.25rem;
+	}
+
+	.stepper-label-text {
+		font-size: 0.75rem;
+	}
+
+	.stepper-label {
+		max-width: 120px;
+		margin-top: 12px;
+	}
+
+	.stepper-step-wrapper {
+		padding: 0.25rem;
+	}
+}
+
+@media (max-width: 576px) {
+	.stepper-wrapper {
+		flex-direction: row;
+		justify-content: space-between;
+	}
+
+	.stepper-item {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.stepper-step {
+		width: 100%;
+		justify-content: center;
+	}
+
+	.stepper-line {
+		position: absolute;
+		top: 1.25rem;
+		left: 50%;
+		width: 100%;
+		height: 2px;
+		background: repeating-linear-gradient(
+			to right,
+			rgba(51, 82, 163, 0.5) 0,
+			rgba(51, 82, 163, 0.5) 4px,
+			transparent 4px,
+			transparent 8px
+		);
+	}
+
+	.stepper-label {
+		margin-top: 10px;
+		margin-left: 0;
+		text-align: center;
+	}
+}
+
+.cursor-pointer {
+	cursor: pointer;
+}
+
+.cursor-default {
+	cursor: default;
+}

@@ -1,0 +1,270 @@
+.download-app-section {
+	background-color: #3352a31a;
+	background-size: cover;
+	background-position: center;
+	height: 100vh;
+}
+
+.download-app-mobile-wrapper {
+	flex: 0 0 35%;
+}
+
+.download-app-mobile-image {
+	max-width: 100%;
+	height: auto;
+}
+
+.download-app-content {
+	color: #333;
+	flex-wrap: wrap;
+}
+
+.download-app-buttons {
+	gap: 1.125rem;
+}
+
+.download-app-content p {
+	margin-bottom: 0rem;
+}
+.download-app-content .download-app-title {
+	font-size: 2.75rem !important;
+	line-height: 3.375rem !important;
+}
+
+.download-app-btn img {
+	display: block;
+	height: auto;
+}
+
+.mobile-image-container {
+	width: 100%;
+	max-width: 360px;
+	aspect-ratio: 1 / 1;
+}
+.mobile-image-member-container {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 1 / 1; /* adjust ratio as needed */
+}
+
+.download-app-description p {
+	margin: 3.75rem 0;
+	color: #4c4c67;
+	font-size: 1.5rem;
+	font-weight: 600;
+}
+
+@media (max-width: 1023.98rem) {
+	.download-app-title {
+		font-size: 2.125rem !important;
+		line-height: 2.75rem;
+	}
+}
+
+@media (max-width: 767.98px) {
+	.download-app-btn {
+		margin: 0.4rem 0.4rem;
+	}
+	.download-app-content .download-app-title {
+		font-size: 2.125rem !important;
+		line-height: 2.75rem !important;
+	}
+	.download-app-description p {
+		margin: 3rem 0;
+	}
+}
+
+@media (max-width: 460px) {
+	.download-app-buttons {
+		justify-content: space-evenly !important;
+		margin-bottom: 1.875rem !important;
+	}
+}
+
+.download-app-btn-text {
+	font-size: 1.25rem;
+	font-weight: 600;
+}
+
+/* MOBILE */
+@media (max-width: 30rem) {
+	/* 480px */
+	.download-app-mobile-wrapper {
+		flex: 1 0 45%;
+	}
+
+	.download-app-subtitle {
+		text-align: center;
+	}
+
+	.download-app-title {
+		font-size: 2.125rem !important;
+		line-height: 2.75rem;
+	}
+
+	.download-app-btn svg {
+		font-size: 1rem;
+	}
+
+	.download-app-content p {
+		margin-bottom: 1rem;
+	}
+
+	.download-app-btn-text {
+		font-size: 0.9375rem;
+		font-weight: 600;
+	}
+
+	.download-app-mobile-image {
+		width: 100% !important;
+	}
+}
+
+@media (min-width: 768.1px) and (max-width: 480px) {
+	.download-app-mobile-wrapper {
+		flex: 1 0 45%;
+	}
+	.download-app-mobile-image {
+		width: 100% !important;
+	}
+}
+
+/* ===========================
+   SECTION LAYOUT 17 STYLES
+   =========================== */
+
+.download-app-17-section {
+	background-color: #ffffff;
+}
+
+/* IMAGE + OVERLAY STRUCTURE */
+.download-app-image-wrapper {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+}
+
+/* IMAGE */
+.download-app-full-image {
+	width: 100%;
+	height: auto;
+	display: block;
+	object-fit: contain;
+}
+
+/* Gradient on the right side of the image */
+.download-app-image-gradient {
+	position: absolute;
+	top: 0;
+	right: 0;
+	width: 80%;
+	height: 100%;
+	pointer-events: none;
+	background: linear-gradient(to left, rgba(247, 244, 236, 0.95), rgba(247, 244, 236, 0));
+	z-index: 1;
+}
+
+/* OVERLAY CONTENT */
+.download-app-overlay {
+	position: absolute;
+	top: 0;
+	right: 0;
+	height: 100%;
+	width: 50%;
+	z-index: 2;
+	display: flex;
+	align-items: center;
+	padding: 3rem;
+}
+
+/* CONTENT */
+.download-app-17-title p {
+	font-size: 1.125rem;
+	line-height: 1.5rem;
+	font-weight: 500;
+	color: #4c4c67;
+}
+.download-section-title {
+	font-size: 2.75rem;
+	line-height: 3.375rem;
+}
+
+/* BUTTONS */
+.download-app-buttons img {
+	display: block;
+	height: auto;
+	width: 172px;
+}
+@media (max-width: 1023.98px) {
+	.download-app-mobile-wrapper {
+		flex: 1 0 45%;
+	}
+	.download-section-title {
+		font-size: 2.125rem;
+		line-height: 3rem;
+	}
+}
+
+/* MOBILE BEHAVIOR */
+@media (max-width: 768.1px) {
+	.download-app-overlay {
+		position: static;
+		width: 100%;
+		padding: 0;
+	}
+	.download-app-mobile-image {
+		width: 100% !important;
+	}
+	.download-app-buttons img {
+		height: 55px;
+		width: 172px;
+	}
+}
+
+@media (max-width: 768.1px) {
+	.download-app-buttons img {
+		height: 57px;
+		width: 172px;
+	}
+	.download-app-full-image {
+		padding-bottom: 0.5rem !important;
+	}
+}
+@media (max-width: 480.1px) {
+	.download-app-full-image {
+		padding-bottom: 1rem !important;
+	}
+}
+@media (max-width: 1024.1px) {
+	.download-app-full-image {
+		padding-bottom: 1.2rem !important;
+	}
+}
+
+.download-app-btn:focus {
+	outline: none;
+	border-radius: 8px;
+	background-color: #2e1b1b !important;
+}
+
+.download-app-btn:focus-visible {
+	border-color: black;
+	border-width: 0.125rem;
+	box-shadow: 0 0 0 0.0625rem rgba(0, 0, 0, 0.35);
+}
+
+.download-bg-image-wrapper {
+	background: linear-gradient(to left, rgba(255, 243, 209, 0.95), rgba(247, 244, 236, 0));
+	width: 100%;
+	position: relative;
+	aspect-ratio: 3 / 1;
+	background-size: cover;
+	background-position: cover;
+	background-repeat: no-repeat;
+}
+.download-bg-image-gradient {
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(to left, rgba(237, 233, 229, 0.95) 40%, rgba(247, 244, 236, 0) 60%);
+	z-index: 0;
+}
